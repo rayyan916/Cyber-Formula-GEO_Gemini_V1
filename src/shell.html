@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-HK"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#070e1b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>高智能方程式Geo · 港島北街道賽</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='9' fill='%23081325'/%3E%3Cpath fill='%23ff602c' d='M3 35L15 12H22L10 35ZM14 35L26 12H33L21 35ZM25 35L37 12H44L32 35Z'/%3E%3C/svg%3E">
+<style>/*STYLE*/</style>
+</head>
+<body data-page="home">
+<svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="m5 5 7 7-7 7m8-14 7 7-7 7"/></symbol>
+<symbol id="i-back" viewBox="0 0 24 24"><path d="m14 5-7 7 7 7M7 12h14"/></symbol>
+<symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4"/><path d="M9 9a3 3 0 1 1 4.5 2.6c-1 .5-1.5 1.2-1.5 2.6m0 2.6v.15"/></symbol>
+<symbol id="i-audio" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 8a6 6 0 0 1 0 8 M19 5a10 10 0 0 1 0 14"/></symbol>
+<symbol id="i-mute" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 9l6 6m0-6-6 6"/></symbol>
+<symbol id="i-full" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></symbol>
+<symbol id="i-helmet" viewBox="0 0 24 24"><path d="M3.6 19.7 2 13c0-5.3 4.1-9.5 9.3-9.5S20 7 21 12l1 6.6Z M20.7 10H10l1.6 4.5 9.9 1.1"/><circle cx="6.6" cy="12.2" r="1"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></symbol>
+<symbol id="i-share" viewBox="0 0 24 24"><path d="M18 8.5v12H5v-12M12 14V3m-4 4 4-4 4 4"/></symbol>
+<symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 21V3h16l-3 5 3 5H4"/><path d="M4 3h5v5H4zm5 5h5v5H9zm5-5h5l-3 5h-2z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-rotate" viewBox="0 0 24 24"><path d="M9 17C5 17 2 15 2 12s4-5 10-5 10 2 10 5c0 2-2.5 4-6 4.8M6 14l3 3-3 3"/></symbol>
+<symbol id="i-bolt" viewBox="0 0 24 24"><path d="m14 2-10 12h7l-1 8 10-12h-7Z" fill="currentColor" stroke-width="1.3"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+<symbol id="i-drive" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.7"/><path d="M3 11h6m6 0h6m-9 4v6"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22S4 14 4 10a8 8 0 1 1 16 0c0 4-8 12-8 12Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+<symbol id="i-again" viewBox="0 0 24 24"><path d="M3 4v6h6m-6 0a9 9 0 1 1 1 7"/></symbol>
+<symbol id="i-geologo" viewBox="0 0 382 93"><g transform="translate(24 0) skewX(-15)">
+<path fill="currentColor" d="M121 0H32Q0 0 0 29V65Q0 92 29 92H119V37H59V56H93V69H36Q27 69 27 60V33Q27 23 38 23H121Z"/>
+<path fill="currentColor" d="M138 0H241V23H130V9ZM130 35H228V55H157V69H239V92H130Z"/>
+<path fill="currentColor" fill-rule="evenodd" d="M278 0H330Q359 0 359 29V63Q359 92 330 92H278Q248 92 248 63V29Q248 0 278 0ZM286 23Q275 23 275 33V59Q275 69 286 69H321Q332 69 332 59V33Q332 23 321 23Z"/></g></symbol>
+</svg>
+<main id="ui">
+ <section id="home" class="screen active" aria-label="高智能方程式Geo">
+  <div class="art"></div>
+  <div class="brand"><i></i>HONG KONG <span></span> STREET SERIES</div>
+  <div class="entry">
+   <h1><span>高智能方程式</span><svg viewBox="0 0 382 93" role="img" aria-label="Geo"><use href="#i-geologo"/></svg></h1>
+   <form id="nameForm">
+    <label for="name"><svg><use href="#i-helmet"/></svg>車手名稱</label>
+    <div class="input"><input id="name" placeholder="輸入你的名字" maxlength="16" autocomplete="off" required enterkeyhint="go" aria-label="車手名稱"><small id="amount">0 / 16</small></div>
+    <button class="primary" type="submit"><span>進入車房</span><svg><use href="#i-arrow"/></svg></button>
+   </form>
+  </div>
+  <div class="homefoot"><span><svg><use href="#i-pin"/></svg>香港島北街道賽道</span><b></b>7.25 KM</div>
+  <div class="heroCar"><strong>30</strong><div><small>SUGO</small>SUPER ASURADA 01</div></div>
+ </section>
+ <section id="garage" class="screen menu">
+  <header><button class="icon back" id="toHome" aria-label="返回封面"><svg><use href="#i-back"/></svg></button><span class="slash"></span><h2>選擇賽車</h2><small>GARAGE</small></header>
+  <div class="showroom" id="showroom">
+   <div class="visor"><button id="rotate"><svg><use href="#i-rotate"/></svg><span>自動旋轉</span></button><button id="preset">車尾視角</button><button id="deployPreview" aria-pressed="false">機件展開</button><button id="resetView">重設視角</button></div>
+   <span id="rotateNote">拖曳旋轉 360°　雙指或滾輪縮放</span>
+  </div>
+  <div id="lineup"></div>
+  <div class="pane">
+   <div class="meta"><b id="modelTeam"></b><span id="modelClass"></span></div>
+   <h3 id="modelName"></h3>
+   <div id="stats"></div>
+   <button class="primary" id="toTrack"><span>選擇賽道</span><svg><use href="#i-arrow"/></svg></button>
+  </div>
+ </section>
+ <section id="track" class="screen menu">
+  <header><button class="icon back" id="toGarage" aria-label="返回車房"><svg><use href="#i-back"/></svg></button><span class="slash"></span><h2>賽事設定</h2><small>CIRCUIT</small></header>
+  <div class="chart">
+   <div class="chartTop"><strong>香港島北</strong><small>HONG KONG ISLAND NORTH</small></div>
+   <canvas id="map" aria-label="選取賽道上的街景位置"></canvas><i id="pin" hidden></i>
+   <div class="chartFoot"><span>© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a></span><a id="streetLink" aria-live="polite" target="_blank" rel="noopener">輕按路線選街景</a><a id="mapsLink" href="https://www.google.com/maps/@22.28057,114.17867,15z?hl=zh-HK" target="_blank" rel="noopener">Google 地圖 ↗</a></div>
+  </div>
+  <div class="pane settings">
+   <div class="stageTitle"><small>賽道</small><b>香港島北街道賽道</b></div>
+   <div class="distances"><span>單圈 <strong>7.25</strong> km</span><span>全程 <strong id="totalDistance"></strong> km</span></div>
+   <div class="choice"><b>比賽圈數</b><div id="laps"><button class="selected">3</button><button>5</button><button>10</button><button>15</button></div></div>
+   <button id="assist" aria-pressed="true"><div>駕駛輔助<small>入彎自動減速及輔助轉向</small></div><span></span></button>
+   <button class="primary" id="start"><span>開始比賽</span><svg><use href="#i-flag"/></svg></button>
+  </div>
+ </section>
+ <div id="tools">
+  <button class="icon" id="audio" aria-label="音效" title="音效"><svg><use href="#i-audio"/></svg></button>
+  <button class="icon" id="help" aria-label="操作說明" title="操作說明"><svg><use href="#i-help"/></svg></button>
+  <button class="icon" id="full" aria-label="全螢幕" title="全螢幕"><svg><use href="#i-full"/></svg></button>
+ </div>
+ <section id="race" class="screen">
+  <div id="scene"></div><div id="fx"></div>
+  <div class="hud">
+   <div id="timing" class="plate"><span class="tag">TIME <b id="timer">00:00.000</b></span><span class="tag">BEST <b id="best">—:——.———</b></span></div>
+   <div class="rankplate plate"><div><small>排名</small><b id="position">6</b><em>/6</em></div><i></i><div><small>圈數</small><b id="lap">1</b><em id="outOf">/3</em></div></div>
+   <div id="location"><span id="roadName">英皇道</span><span id="turn"></span></div>
+   <div id="routeHUD"><canvas id="mini" width="520" height="174"></canvas></div>
+   <button class="icon" id="pauseBtn" aria-label="暫停比賽"><svg><use href="#i-pause"/></svg></button>
+   <div id="speedo">
+    <div class="speedRow"><b id="speed">0</b><small>KM/H</small><span id="gear">1</span></div>
+    <div class="bar"><i id="revs"></i></div>
+    <div class="rpm"><em id="rpm">2400 RPM</em><b id="status"></b></div>
+   </div>
+   <div id="alert"></div><div id="count"></div>
+   <div id="joystick" aria-label="左右轉向"><i></i><svg class="l"><use href="#i-arrow"/></svg><svg class="r"><use href="#i-arrow"/></svg><div id="thumb"><svg><use href="#i-drive"/></svg></div></div>
+   <div class="drive">
+    <button id="mode"><span id="modeLabel">彎道</span><b id="modeEN">TECHNICAL</b><svg><use href="#i-again"/></svg></button>
+    <button id="boost" class="standby"><svg><use href="#i-bolt"/></svg><b id="boostTitle">升壓渦</b><span id="boostLabel">220 km/h</span><i id="boostLine"></i></button>
+    <button id="brake" class="pedal"><div></div>煞車</button>
+    <button id="gas" class="pedal"><div></div>油門</button>
+   </div>
+  </div>
+ </section>
+ <section id="results" class="screen menu">
+  <header><span class="slash"></span><h2>比賽結果</h2><small>RACE RESULTS</small></header>
+  <div id="resultLeft">
+   <div class="finishHero"><div><small id="byline"></small><strong id="finalRank">P1</strong><span id="playerName"></span></div><img id="endCar" alt=""></div>
+   <div id="summary"></div>
+   <div class="shareLine"><button id="share"><svg><use href="#i-share"/></svg>分享成績</button><button id="card">儲存成績圖</button><button id="copy">複製文字</button></div>
+  </div>
+  <div class="pane final">
+   <div id="standing"></div>
+   <div class="options"><button id="change">重選賽車</button><button class="primary" id="again"><span>再賽一場</span><svg><use href="#i-again"/></svg></button></div>
+  </div>
+ </section>
+ <div class="veil" id="pause" hidden><div class="dialog pausebox">
+  <div class="meta"><b>PAUSED</b><span id="runTime"></span></div>
+  <h2>比賽暫停</h2>
+  <button class="primary" id="resume"><span>繼續比賽</span><svg><use href="#i-arrow"/></svg></button>
+  <div class="options"><button id="restart">重新起跑</button><button id="quit">返回車房</button></div>
+  <div class="options"><button id="pauseAudio">音效</button><button id="pauseHelp">操作說明</button><button id="quality">畫質</button></div>
+ </div></div>
+ <div class="veil" id="manual" hidden><div class="dialog helpbox">
+  <button id="closeHelp" class="icon" aria-label="關閉說明"><svg><use href="#i-close"/></svg></button>
+  <div class="meta"><b>DRIVER GUIDE</b></div><h2>駕駛指南</h2>
+  <div class="guide">
+   <div><b>轉向及加減速</b><p>左拇指左右拖曳搖桿，拖得越遠，轉向幅度越大。右拇指長按油門或煞車。支援同時操作。</p><p>鍵盤用方向鍵或 WASD。按 P 或 Esc 暫停。</p></div>
+   <div><b>駕駛模式　M</b><p>輕按右下模式鍵輪流切換。Technical Circuit 適合急彎，Aero 適合長直路，Rally 可提高穩定性及減輕碰撞減速。</p><p>也可按 1、2、3 直接選擇。</p></div>
+   <div><b>升壓渦及螺旋升壓　空白鍵</b><p>時速達 220 公里，輕按亮起的升壓渦鍵。駕駛<strong>新阿斯拉達 AKF-0</strong> 或 <strong>凰呀 AN-21</strong> 時，於升壓渦期間再按一次即可啟動二段「螺旋升壓」額外爆發加速！使用後冷卻 12 秒，猛烈撞擊會中止加速。</p></div>
+   <div><b>彎道及圈速</b><p>留意上方轉向箭嘴及建議入彎速度。按賽道圖可選位置，再按街景連結前往 Google 地圖。開啟輔助可自動減速和修正方向。關閉後需自行提早煞車。最快圈速及成績紀錄儲存於本機。</p></div>
+  </div>
+  <small id="rendererName"></small>
+  <small id="credits"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a>　<a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">ODbL 1.0</a>　<button id="downloadMap">下載賽道地圖資料</button></small>
+ </div></div>
+ <div id="loading" hidden><div><svg viewBox="0 0 382 93"><use href="#i-geologo"/></svg><span id="loadingTxt">正在準備賽車</span><i></i></div></div>
+ <div id="notice" role="status"></div>
+ <canvas id="world" hidden></canvas>
+</main>
+<script>/*GAME*/</script></body></html>
