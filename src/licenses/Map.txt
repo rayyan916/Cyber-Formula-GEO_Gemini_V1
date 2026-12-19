@@ -1,0 +1,13 @@
+Hong Kong Island North • Map data © OpenStreetMap contributors
+https://www.openstreetmap.org/copyright
+Hong Kong regional extract via Geofabrik
+https://download.geofabrik.de/asia/china/hong-kong.html
+
+The derivative spatial database supplied as src/data/hk.json is available under
+the Open Database License (ODbL) 1.0.
+https://opendatacommons.org/licenses/odbl/1-0/
+
+This game uses a local east/south grid, a simplified and rounded racing line,
+simplified building and park outlines, road segments and coastline. Building
+heights may be approximate. No Google Maps tiles or Street View panoramas are
+bundled. The separate Google Maps and Street View links require network access.
